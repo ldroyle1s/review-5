@@ -64,6 +64,11 @@ body > header > h1 {
    text-align: center;
 }
 
+
+body > header > nav.horizontal a {
+   color: rgb(239,240,224);
+}
+
 /* Header Navigation List Styles */
 
 body > header > nav.horizontal {

@@ -25,7 +25,6 @@
 body{
    display: -webkit-flex;
    display: flex;
-
    -webkit-flex-flow: row wrap;
    flex-flow: row wrap;
 }
@@ -33,23 +32,69 @@ body{
 #left{
  flex-grow: 1;
  flex-shrink: 8;
- flex-basis: 351px;
+ flex-basis: 130px;
 }
 
 #right{
+flex-grow: 8;
+flex-shrink: 1;
+flex-basis: 351px;
+}
+section.tips{
+   display: -webkit-flex;
+   display: flex;
+   -webkit-flex-flow: row wrap;
+   flex-flow: row wrap;
+}
+article{
+flex-grow: 2;
+flex-shrink: 1;
+flex-basis: 351px;
+}
+
+aside{
 flex-grow: 1;
 flex-shrink: 2;
 flex-basis: 250px;
 }
-section.tips{
-   
+.horizontal ul{
+   display: -webkit-flex;
+   display: flex;
+   -webkit-flex-flow: column wrap;
+   flex-flow: column wrap;
 }
-
 /* ===============================
 	Mobile Devices: 0 to 480px 
    ===============================
 */
-	
+@media only screen and (max-width: 480px) {
+   nav.vertical ul{
+      display: flex;
+      display: -webkit-flex;
+      -webkit-flex-flow: column wrap;
+      flex-flow: column wrap;
+      height: 240px;
+   }
+   section#left{ 
+      order: 99;
+      -webkit-order: 99;
+ 
+   }
+   footer{
+      order: 100;
+      -webkit-order: 100;
+   }
+
+   a#navicon{
+      display: block;
+   }
+   .horizontal ul{
+      display: none;
+   }
+   a#navicon:hover+ul, nav.horizontal ul:hover{
+      display: block;
+   }
+}
 
 
 
@@ -58,6 +103,11 @@ section.tips{
 	Tablet and Desktop Devices: 481px or more 
    ============================================
 */
+@media only screen and (min-width: 481px){
 
+   .horizontal ul{
+      height: 160px;
+   }
+}
 
 
